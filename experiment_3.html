@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 3</title>
+    <style>
+        form{
+            height:830px;
+            width:510px;
+            background-color:aqua;
+            border-radius:10px;
+            margin:0px;
+            padding: opx;
+            
+        }
+        .admisson{
+            align-items:center;
+            justify-content:center;
+            background-color:pink;
+            border-radius:5px;
+            flex-direction:column;
+            display:flex;
+            height:120px;
+
+            
+
+        }
+        .gender{
+            display:flex;
+            display:inline;
+            margin-right:180px;
+        }
+        .branch{
+            margin-right:20px
+        }
+        .subject{
+            margin-right:20px
+        }
+        .button{
+            justify-content:center;
+            display:flex;
+        }
+        body{
+            display:flex;
+            justify-content:center;
+            margin-top:0px; 
+        }
+       
+    </style>
+</head>
+<body>
+    
+    <form>
+        <div class="admisson">
+            <H1><u><center>Admission Form</center></u></H1>
+            <h2><u><center>Government Engineering College Sheikhpura</center></u></h2>
+        </div>
+         <h3><u><center>Student Detail</center></u></h3>
+        <div style="display: flex; gap:120px;">
+            
+            <div>
+                
+                <label for=" Name" id=" Name"> Name</label><br>
+                <input type="text" placeholder="Enter Name">
+                <br>
+            </div>
+           <div>
+            <label for="Date of Birth" id="Date of Birth">Date of Birth</label><br>
+            <input type="text" placeholder="dd/mm/yyyy">
+            <br>
+            <br>
+        </div>
+        </div>
+        
+        <div style="display:flex; gap:120px">
+            <div>
+                <label for="Mobile no." id="Mobile no.">Mobile no.</label><br>
+                <input type="text" placeholder="Enter Mobile no.">
+                <br>
+            </div>
+            <div>
+                <label for="Roll no." id="Roll no.">Roll no.</label><br>
+                <input type="text" placeholder="Enter Roll no">
+                <br>
+                <br>
+            </div>
+        </div>
+       <fieldset>
+       <legend>adding</legend>
+        h
+        p
+        q
+        t
+        tf
+        ff
+
+       </fieldset>
+        <hr>
+        <h3><u><center>Address</center></u></h3>
+        <div style="display:flex; gap:120px;">
+            <div>
+                <label for="City" id="City">City/Village</label><br>
+                <input type="text" placeholder="Enter City/Village">
+                <br>
+            </div>
+            <div>
+                 <label for="post office" id="post office">post office</label><br>
+                <input type="text" placeholder="post office">
+                <br>
+                <br>
+            </div>
+        </div>
+        <div style="display:flex; gap: 120px;">
+            <div>
+                <label for="District" id="District">District</label><br>
+                <input type="text" placeholder="District">
+                <br>
+            </div>
+            <div>
+                <label for="Pin Code" id="Pin Code">Pin Code</label><br>
+                <input type="text" placeholder="Pin Code">
+                <br>
+                <br>
+            </div>
+        </div>
+        
+        <hr>
+        <h3><u><center>Gender</center></u></h3>
+        <label class="gender">
+            <input type="radio" name="Gender" value="Gender"> Male
+        </label>
+        <label class="gender">
+            <input type="radio" name="Gender" value="Gender"> Female
+        </label>
+        <hr>
+        <h3><u><center>Branch</center></u></h3>
+        <label class="branch">
+            <input type="radio" name="branch" value="CSE"> CSE
+        </label>
+
+        <label class="branch">
+            <input type="radio" name="branch" value="EE"> EE
+        </label>
+
+        <label class="branch">
+            <input type="radio" name="branch" value="ECE"> ECE
+        </label>
+
+        <label class="branch">
+            <input type="radio" name="branch" value="Civil"> Civil
+        </label>
+
+        <label class="branch">
+            <input type="radio" name="branch" value="Mechanical"> Mechanical
+        </label><br>
+        <hr>
+        <h3><u><center>Subjects</center></u></h3>
+        <label class="subject">
+            <input type="checkbox" name="subject" value="Physics"> Physics
+        </label>
+
+        <label class="subject">
+            <input type="checkbox" name="subject" value="Maths"> Maths
+        </label>
+
+        <label class="subject">
+            <input type="checkbox" name="subject" value="Chemistry"> Chemistry
+        </label>
+        <label class="subject">
+            <input type="checkbox" name="subject" value="Python"> Python
+        </label>
+
+        <label class="subject">
+            <input type="checkbox" name="subject" value="Java"> Java
+        </label><br>
+        <hr>
+        <label>Chosse your District</label>
+        <select>
+            <option>District</option>
+            <option>Rohtas</option>
+            <option>Kaimur</option>
+            <option>Gaya</option>
+            <option>Nawada</option>
+            <option>Nalanda</option>
+            <option>Kaimur</option>
+            <option>Buxar</option>
+            <option>Bhagalpur</option>
+            <option>Siwan</option>
+            <option>Sheikhpura</option>
+            <br>
+            <hr>
+        </select>
+        <br>
+        <br>
+        <div class="button">
+                <button type="Submit">Submit</button>
+        </div>
+    </form>
+</body>
+</html>
